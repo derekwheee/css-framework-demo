@@ -1,0 +1,70 @@
+.main {
+    // Main content wrapper
+}
+
+.tabs {
+    // Tabs container
+}
+
+.tabsList {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.2);
+}
+
+.tabsTrigger {
+    padding: 1rem 1.5rem;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    color: var(--color-fg);
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    &[data-state='active'] {
+        border-bottom-color: var(--color-primary);
+        color: var(--color-primary);
+    }
+}
+
+.tabsContent {
+    animation: fadeIn 0.5s ease;
+
+    h2 {
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+    }
+
+    p {
+        margin-bottom: 1rem;
+        line-height: 1.6;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.accordion {
+    // Accordion wrapper
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}

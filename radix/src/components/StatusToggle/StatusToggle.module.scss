@@ -1,0 +1,19 @@
+$transition-speed: 0.3s;
+
+.toggle {
+    padding: 0.5rem 1rem;
+    border: 2px solid currentColor;
+    border-radius: 20px;
+    background: transparent;
+    cursor: pointer;
+    transition: all $transition-speed ease;
+    font-weight: 500;
+    color: var(--color-fg);
+}
+
+.active {
+    background: var(--color-accent);
+    color: white;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
+}

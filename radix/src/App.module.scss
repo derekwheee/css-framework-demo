@@ -1,0 +1,16 @@
+$transition-speed: 0.3s;
+
+.app {
+    border-radius: 12px;
+    padding: 2rem;
+    min-height: 500px;
+    transition: all $transition-speed ease;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    background: var(--color-bg);
+    color: var(--color-fg);
+}
+
+.active {
+    transform: scale(1.02);
+    box-shadow: 0 25px 80px rgba(102, 126, 234, 0.4);
+}

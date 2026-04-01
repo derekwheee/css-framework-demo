@@ -1,0 +1,33 @@
+$transition-speed: 0.3s;
+
+.btn {
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all $transition-speed ease;
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+}
+
+.primary {
+    background: var(--color-primary);
+    color: white;
+
+    &:hover {
+        background: var(--color-primary-hover);
+    }
+}
+
+.secondary {
+    background: var(--color-secondary);
+    color: var(--color-fg);
+
+    &:hover {
+        background: var(--color-secondary-hover);
+    }
+}
